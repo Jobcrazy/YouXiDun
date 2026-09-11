@@ -4,7 +4,7 @@
 #include <stdio.h>
 #include <string.h>
 
-typedef int (__cdecl *ShieldInitFn)(const char *host, const char *app_id);
+typedef int (__stdcall *ShieldInitFn)(const char *host, const char *app_id);
 
 static HMODULE shield_module;
 
